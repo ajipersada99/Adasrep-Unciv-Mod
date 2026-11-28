@@ -104,16 +104,7 @@
   {
     "name": "Money Laundry",
     "happiness": 10,
-    "maintenance": 10000,
+    "maintenance": 100,
     "requiredTech": "Akulturasi Masyarakat"
-  },
-  {
-    "name": "DELETE Bahá'í Lotus Temple"
-  },
-  {
-    "name": "DELETE Dyrehavsbakken"
-  },
-  {
-    "name": "DELETE Kansai International Airport"
   }
 ]
