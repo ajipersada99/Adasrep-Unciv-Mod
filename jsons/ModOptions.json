@@ -3,9 +3,9 @@
   "author": "Aji Persada",
   "modUrl": "https://github.com",
   "defaultBranch": "main",
-  "buildingsToRemove": [
-    "Bahá'í Lotus Temple",
-    "Dyrehavsbakken",
-    "Kansai International Airport"
+  "uniques": [
+    "Cannot build [Bahá'í Lotus Temple]",
+    "Cannot build [Dyrehavsbakken]",
+    "Cannot build [Kansai International Airport]"
   ]
 }
