@@ -11,40 +11,49 @@
       "[+400]% [Happiness] [in all cities]",
       "[+200]% [Science] [in all cities]",
       "[+200]% [Faith] [in all cities]",
-      "[+100]% [Gold] [in all cities]"
+      "[+100]% [Gold] [in all cities]",
+      "[-45]% enemy spy effectiveness <in cities with a [Constabulary]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "[+100]% spy effectiveness [in all cities]",
+      "[+100]% counterintelligence effectiveness [in all cities]",
+      "New spies start with [1] level(s)"
     ],
     "cities": [
-    "Centralia",
-    "Bhineka",
-    "Astana",
-    "Dharma",
-    "Sasana",
-    "Arcanagara",
-    "Karsa",
-    "Kencana",
-    "Mahardika",
-    "Cakrawala",
-    "Nusadaya",
-    "Arunika",
-    "Jayakarta",
-    "Wiranata",
-    "Samudera",
-    "Ratnadipa",
-    "Suryanegara",
-    "Adinata",
-    "Pradipta",
-    "Raya"
-],
-"innerColor": [
-    225,
-    180,
-    0
-],
-"outerColor": [
-    10,
-    102,
-    204
-],
+      "Centralia",
+      "Bhineka",
+      "Astana",
+      "Dharma",
+      "Sasana",
+      "Arcanagara",
+      "Karsa",
+      "Kencana",
+      "Mahardika",
+      "Cakrawala",
+      "Nusadaya",
+      "Arunika",
+      "Jayakarta",
+      "Wiranata",
+      "Samudera",
+      "Ratnadipa",
+      "Suryanegara",
+      "Adinata",
+      "Pradipta",
+      "Raya"
+    ],
+    "innerColor": [
+      225,
+      180,
+      0
+    ],
+    "outerColor": [
+      10,
+      102,
+      204
+    ],
     "civilopediaText": [
       {
         "text": "Adasrep Federation is defined by the Omnipotent Policy: wise policy brings glory."
