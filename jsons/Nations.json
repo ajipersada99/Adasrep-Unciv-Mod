@@ -20,7 +20,7 @@
       "Gain an extra spy <upon entering the [Renaissance era]>",
       "[+100]% spy effectiveness [in all cities]",
       "[+100]% counterintelligence effectiveness [in all cities]",
-      "New spies start with level(s)"
+      "New spies start with [2] level(s)"
     ],
     "cities": [
       "Centralia",
@@ -62,14 +62,14 @@
       "Taji Halimun"
     ],
     "innerColor": [
-      225,
-      180,
-      0
+      226,
+      183,
+      12
     ],
     "outerColor": [
       10,
-      102,
-      204
+      97,
+      194
     ],
     "civilopediaText": [
       {
