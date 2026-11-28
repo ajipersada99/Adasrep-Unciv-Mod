@@ -1,3 +1,4 @@
+
 [
   {
     "name": "Baricade",
@@ -106,5 +107,23 @@
     "happiness": 10,
     "maintenance": 10000,
     "requiredTech": "Akulturasi Masyarakat"
+  },
+  {
+    "name": "Baháʼí Lotus Temple",
+    "_mergeAction": {
+      "action": "REMOVE"
+    }
+  },
+  {
+    "name": "Dyrehavsbakken",
+    "_mergeAction": {
+      "action": "REMOVE"
+    }
+  },
+  {
+    "name": "Kansai International Airport",
+    "_mergeAction": {
+      "action": "REMOVE"
+    }
   }
 ]
