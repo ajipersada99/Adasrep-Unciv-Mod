@@ -106,25 +106,4 @@
     "happiness": 10,
     "maintenance": 100,
     "requiredTech": "Akulturasi Masyarakat"
-  },
-  {
-    "name": "Bahá'í Lotus Temple",
-    "uniqueTo": "Barbarians",
-    "uniques": ["Unbuildable"]
-  },
-  {
-    "name": "Bahá’í Lotus Temple",
-    "uniqueTo": "Barbarians",
-    "uniques": ["Unbuildable"]
-  },
-  {
-    "name": "Dyrehavsbakken",
-    "uniqueTo": "Barbarians",
-    "uniques": ["Unbuildable"]
-  },
-  {
-    "name": "Kansai International Airport",
-    "uniqueTo": "Barbarians",
-    "uniques": ["Unbuildable"]
   }
-]
