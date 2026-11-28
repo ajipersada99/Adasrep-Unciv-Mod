@@ -44,12 +44,12 @@
       }
     ],
     "uniques": [
-      "Gain [500] [Gold]",
-      "[+5 Happiness] [in capital]",
-      "[+5 Culture] [in capital]",
-      "[+5 Science] [in capital]",
-      "[+5 Production] [in capital]",
-      "[+5 Food] [in capital]"
+      "Gain [1000] [Gold]",
+      "[+10 Happiness] [in capital]",
+      "[+10 Culture] [in capital]",
+      "[+10 Science] [in capital]",
+      "[+10 Production] [in capital]",
+      "[+10 Food] [in capital]"
     ]
   },
   {
