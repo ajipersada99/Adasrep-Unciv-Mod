@@ -1,10 +1,10 @@
 {
   "isBaseRuleset": false,
   "author": "Aji Persada",
-  "modUrl": "",
-  "defaultBranch": "master",
+  "modUrl": "https://github.com",
+  "defaultBranch": "main",
   "buildingsToRemove": [
-    "Baháʼí Lotus Temple",
+    "Bahá'í Lotus Temple",
     "Dyrehavsbakken",
     "Kansai International Airport"
   ]
