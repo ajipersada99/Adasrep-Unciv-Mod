@@ -107,5 +107,41 @@
     "happiness": 10,
     "maintenance": 100,
     "requiredTech": "Akulturasi Masyarakat"
+  },
+  {
+    "name": "Bahá'í Lotus Temple",
+    "isWonder": true,
+    "cost": 999999,
+    "uniques": [
+      "Cannot be built",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Bahá’í Lotus Temple",
+    "isWonder": true,
+    "cost": 999999,
+    "uniques": [
+      "Cannot be built",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Kansai International Airport",
+    "isWonder": true,
+    "cost": 999999,
+    "uniques": [
+      "Cannot be built",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Dyrehavsbakken",
+    "isWonder": true,
+    "cost": 999999,
+    "uniques": [
+      "Cannot be built",
+      "Will not be displayed in Civilopedia"
+    ]
   }
 ]
