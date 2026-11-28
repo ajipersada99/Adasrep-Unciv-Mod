@@ -14,7 +14,7 @@
         ],
         "uniques": [
             "Can move immediately once bought",
-            "[+500]% Strength",
+            "[+1000]% Strength",
             "Can see over obstacles"
         ],
         "attackSound": "nonmetalhit",
