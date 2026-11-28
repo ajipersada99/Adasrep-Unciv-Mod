@@ -16,7 +16,7 @@
       {
         "name": "Keberlangsungan",
         "row": 1,
-        "column": 2,
+        "column": 4,
         "requires": [
           "Kehidupan"
         ],
@@ -28,7 +28,7 @@
       {
         "name": "Perkembangan",
         "row": 2,
-        "column": 2,
+        "column": 1,
         "requires": [
           "Keberlangsungan"
         ],
@@ -40,7 +40,7 @@
       {
         "name": "Kemakmuran",
         "row": 2,
-        "column": 1,
+        "column": 4,
         "requires": [
           "Perkembangan"
         ],
@@ -94,7 +94,7 @@
       {
         "name": "Entertainment",
         "row": 1,
-        "column": 2,
+        "column": 4,
         "requires": [
           "Sosial Media"
         ],
@@ -116,7 +116,7 @@
       {
         "name": "Keamanan Nasional",
         "row": 2,
-        "column": 2,
+        "column": 4,
         "requires": [
           "Tuntutan"
         ],
@@ -128,7 +128,7 @@
       {
         "name": "Agresi Militer",
         "row": 3,
-        "column": 2,
+        "column": 4,
         "requires": [
           "Keamanan Nasional"
         ],
