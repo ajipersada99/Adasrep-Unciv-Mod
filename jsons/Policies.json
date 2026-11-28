@@ -7,7 +7,7 @@
       {
         "name": "Kehidupan",
         "row": 1,
-        "column": 2,
+        "column": 1,
         "uniques": [
           "[+10]% [Food] [in all cities]",
           "[+10]% [Gold] [in all cities]"
@@ -15,7 +15,7 @@
       },
       {
         "name": "Keberlangsungan",
-        "row": 2,
+        "row": 1,
         "column": 2,
         "requires": [
           "Kehidupan"
@@ -27,7 +27,7 @@
       },
       {
         "name": "Perkembangan",
-        "row": 3,
+        "row": 2,
         "column": 2,
         "requires": [
           "Keberlangsungan"
@@ -39,20 +39,20 @@
       },
       {
         "name": "Kemakmuran",
-        "row": 4,
-        "column": 2,
+        "row": 2,
+        "column": 1,
         "requires": [
           "Perkembangan"
         ],
         "uniques": [
           "[+15]% [Gold] [in all cities]",
-          "[+10]% [Food] [in all cities]"
+          "[+10]% [Faith] [in all cities]"
         ]
       },
       {
         "name": "Inovasi",
-        "row": 5,
-        "column": 2,
+        "row": 3,
+        "column": 1,
         "requires": [
           "Kemakmuran"
         ],
@@ -85,7 +85,7 @@
       {
         "name": "Sosial Media",
         "row": 1,
-        "column": 2,
+        "column": 1,
         "uniques": [
           "[+100]% [Culture] [in all cities]",
           "[+100]% [Science] [in all cities]"
@@ -93,7 +93,7 @@
       },
       {
         "name": "Entertainment",
-        "row": 2,
+        "row": 1,
         "column": 2,
         "requires": [
           "Sosial Media"
@@ -104,8 +104,8 @@
       },
       {
         "name": "Tuntutan",
-        "row": 3,
-        "column": 2,
+        "row": 2,
+        "column": 1,
         "requires": [
           "Entertainment"
         ],
@@ -115,7 +115,7 @@
       },
       {
         "name": "Keamanan Nasional",
-        "row": 4,
+        "row": 2,
         "column": 2,
         "requires": [
           "Tuntutan"
@@ -127,7 +127,7 @@
       },
       {
         "name": "Agresi Militer",
-        "row": 5,
+        "row": 3,
         "column": 2,
         "requires": [
           "Keamanan Nasional"
