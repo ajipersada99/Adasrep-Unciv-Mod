@@ -1,9 +1,10 @@
+
 [
   {
     "name": "Adasrep Federation",
     "leaderName": "Adzi",
     "preferredVictoryType": "Domination",
-    "uniqueName": "Omnipotent Policy", 
+    "uniqueName": "Omnipotent Policy",
     "uniques": [
       "[+1000]% [Production] [in all cities]",
       "[+1000]% [Culture] [in all cities]",
@@ -20,7 +21,9 @@
       "Gain an extra spy <upon entering the [Renaissance era]>",
       "[+100]% spy effectiveness [in all cities]",
       "[+100]% counterintelligence effectiveness [in all cities]",
-      "New spies start with [2] level(s)"
+      "New spies start with [2] level(s)",
+      "[+100]% Strength <for [Embarked] units> <when defending>",
+      "[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>"
     ],
     "cities": [
       "Centralia",
