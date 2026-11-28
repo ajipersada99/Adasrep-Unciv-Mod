@@ -55,7 +55,7 @@
     "cost": 2500,
     "cityStrength": 100,
     "maintenance": 1000,
-    "requiredTech": "Parallel Physics",
+    "requiredTech": "Particle Physics",
     "civilopediaText": [
       {
         "text": "An advanced energy weapon system that strengthens the city's defensive power through concentrated particle energy."
