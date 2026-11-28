@@ -6,7 +6,7 @@
     "hurryCostModifier": 25,
     "maintenance": 1,
     "uniques": [
-      "New [Military] units start with [8500] XP [in this city]",
+      "New [Military] units start with XP [in this city]",
       "All newly-trained [Military] units [in this city] receive the [Rejuvenation] promotion",
       "All newly-trained [Military] units [in this city] receive the [March] promotion",
       "All newly-trained [Military] units [in this city] receive the [Command] promotion",
@@ -76,7 +76,7 @@
     "uniques": [
       "[-50]% unhappiness from the number of cities",
       "[-50]% unhappiness from [Population] [in all cities]",
-      "[10] Happiness from each type of luxury resource"
+      " Happiness from each type of luxury resource"
     ],
     "civilopediaText": [
       {
@@ -106,5 +106,25 @@
     "happiness": 10,
     "maintenance": 100,
     "requiredTech": "Akulturasi Masyarakat"
+  },
+  {
+    "name": "Bahá'í Lotus Temple",
+    "uniqueTo": "Barbarians",
+    "uniques": ["Unbuildable"]
+  },
+  {
+    "name": "Bahá’í Lotus Temple",
+    "uniqueTo": "Barbarians",
+    "uniques": ["Unbuildable"]
+  },
+  {
+    "name": "Dyrehavsbakken",
+    "uniqueTo": "Barbarians",
+    "uniques": ["Unbuildable"]
+  },
+  {
+    "name": "Kansai International Airport",
+    "uniqueTo": "Barbarians",
+    "uniques": ["Unbuildable"]
   }
 ]
