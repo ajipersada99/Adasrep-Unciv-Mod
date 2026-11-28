@@ -2,8 +2,8 @@
   {
     "name": "Rapid Fire",
     "uniques": [
-      "[3] Range",
-      "[8] additional attacks per turn"
+      "[5] Range",
+      "[10] additional attacks per turn"
     ],
     "civilopediaText": [
       {
@@ -50,8 +50,8 @@
   {
     "name": "Search and Find",
     "uniques": [
-      "[5] Movement",
-      "[3] Sight"
+      "[10] Movement",
+      "[5] Sight"
     ],
     "civilopediaText": [
       {
