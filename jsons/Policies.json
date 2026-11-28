@@ -1,3 +1,4 @@
+
 [
   {
     "name": "Peradaban",
@@ -37,6 +38,30 @@
         ]
       },
       {
+        "name": "Kemakmuran",
+        "row": 4,
+        "column": 2,
+        "requires": [
+          "Perkembangan"
+        ],
+        "uniques": [
+          "[+15]% [Gold] [in all cities]",
+          "[+10]% [Food] [in all cities]"
+        ]
+      },
+      {
+        "name": "Inovasi",
+        "row": 5,
+        "column": 2,
+        "requires": [
+          "Kemakmuran"
+        ],
+        "uniques": [
+          "[+15]% [Production] [in all cities]",
+          "[+15]% [Science] [in all cities]"
+        ]
+      },
+      {
         "name": "Peradaban Complete",
         "uniques": [
           "[+50]% Golden Age length"
@@ -45,6 +70,7 @@
     ],
     "uniques": [
       "Gain [1000] [Gold]",
+      "Gain [250] [Culture]",
       "[+10 Happiness] [in capital]",
       "[+10 Culture] [in capital]",
       "[+10 Science] [in capital]",
