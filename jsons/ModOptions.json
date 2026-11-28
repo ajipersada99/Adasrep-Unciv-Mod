@@ -2,10 +2,5 @@
   "isBaseRuleset": false,
   "author": "Aji Persada",
   "modUrl": "https://github.com",
-  "defaultBranch": "main",
-  "uniques": [
-    "Cannot build [Bahá'í Lotus Temple]",
-    "Cannot build [Dyrehavsbakken]",
-    "Cannot build [Kansai International Airport]"
-  ]
+  "defaultBranch": "main"
 }
