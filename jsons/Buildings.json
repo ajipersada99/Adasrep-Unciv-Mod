@@ -54,7 +54,7 @@
     "cost": 2500,
     "cityStrength": 100,
     "cityHealth": 1000,
-    "maintenance": 10000,
+    "maintenance": 5000,
     "requiredTech": "Particle Physics",
     "civilopediaText": [
       {
@@ -104,7 +104,7 @@
   {
     "name": "Money Laundry",
     "happiness": 10,
-    "maintenance": 40000,
+    "maintenance": 10000,
     "requiredTech": "Akulturasi Masyarakat"
   }
 ]
