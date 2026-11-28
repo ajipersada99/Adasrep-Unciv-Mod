@@ -20,7 +20,7 @@
       "Gain an extra spy <upon entering the [Renaissance era]>",
       "[+100]% spy effectiveness [in all cities]",
       "[+100]% counterintelligence effectiveness [in all cities]",
-      "New spies start with [1] level(s)"
+      "New spies start with level(s)"
     ],
     "cities": [
       "Centralia",
@@ -43,6 +43,23 @@
       "Adinata",
       "Pradipta",
       "Raya"
+    ],
+    "spyNames": [
+      "Telik Sandi",
+      "Sandi Yudha",
+      "Niskala",
+      "Gayatri",
+      "Mahesa",
+      "Malahayati",
+      "Bayuaji",
+      "Srikandi",
+      "Kala Cakra",
+      "Wirasena",
+      "Larasati",
+      "Cakrawira",
+      "Garuda Hitam",
+      "Dyah Pitaloka",
+      "Taji Halimun"
     ],
     "innerColor": [
       225,
