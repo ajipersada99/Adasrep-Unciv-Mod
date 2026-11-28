@@ -1,8 +1,5 @@
 {
-  "isBaseRuleset": false,
-  "uniques": [
-    "Mod requires [More Wonders]"
-  ],
+  "isBaseRuleset": true,
   "buildingsToRemove": [
     "Bahá'í Lotus Temple",
     "Bahá’í Lotus Temple",
