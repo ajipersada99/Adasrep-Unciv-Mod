@@ -28,10 +28,10 @@
       "[+100]% Strength <for [Embarked] units> <when defending>",
       "[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>",
       "[-15]% Culture cost of adopting new Policies",
-      "[-15]% Culture cost of natural border growth [in all cities]", 
+      "[-15]% Culture cost of natural border growth [in all cities]",
       "No damage penalty for wounded units <for [non-[Air]] units>",
-      "[+1] Sight <for [Military] [Land] units>",
-      "[+1] Sight <for [Embarked] units>", 
+      "[+2] Sight <for [{Military} {Land}] units>",
+      "[+3] Sight <for [{Military} {Water}] units>"
     ],
     "cities": [
       "Centralia",
