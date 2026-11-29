@@ -19,11 +19,18 @@
       "Gain an extra spy <upon entering the [Renaissance era]>",
       "Gain an extra spy <upon entering the [Renaissance era]>",
       "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
+      "Gain an extra spy <upon entering the [Renaissance era]>",
       "[+100]% spy effectiveness [in all cities]",
       "[+100]% counterintelligence effectiveness [in all cities]",
       "New spies start with [2] level(s)",
       "[+100]% Strength <for [Embarked] units> <when defending>",
-      "[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>"
+      "[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>",
+      "[-15]% Culture cost of adopting new Policies",
+      "[-15]% Culture cost of natural border growth [in all cities]", 
+      "No damage penalty for wounded units <for [non-[Air]] units>", 
     ],
     "cities": [
       "Centralia",
@@ -45,7 +52,12 @@
       "Suryanegara",
       "Adinata",
       "Pradipta",
-      "Raya"
+      "Raya",
+      "Dirgantara",
+      "Widyapura",
+      "Nagaraksa",
+      "Tarumanegara",
+      "Wijayakusuma"
     ],
     "spyNames": [
       "Telik Sandi",
@@ -62,7 +74,12 @@
       "Cakrawira",
       "Garuda Hitam",
       "Dyah Pitaloka",
-      "Taji Halimun"
+      "Taji Halimun",
+      "Rangga Wisesa",
+      "Arya Wiratama",
+      "Dewi Andini",
+      "Jaya Kusuma",
+      "Raden Mahendra"
     ],
     "innerColor": [
       226,
