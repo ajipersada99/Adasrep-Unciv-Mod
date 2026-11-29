@@ -101,322 +101,282 @@
   },
   {
     "name": "Brussels",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Brussels"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Bucharest",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Bucharest"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Florence",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Florence"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Kabul",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Kabul"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Kuala Lumpur",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Kuala Lumpur"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Milan",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Milan"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Monaco",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Monaco"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Prague",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Prague"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Yerevan",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Yerevan"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Bratislava",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "cities": [
-      "Bratislava"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Cape Town",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Cape Town"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Manila",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Manila"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Mombasa",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Mombasa"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Quebec City",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Quebec City"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Ragusa",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Ragusa"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Rio de Janeiro",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Rio de Janeiro"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Sydney",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Sydney"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Venice",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "cities": [
-      "Venice"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Antwerp",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Antwerp"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Cahokia",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Cahokia"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Colombo",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Colombo"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Genoa",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Genoa"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Hong Kong",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Hong Kong"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Singapore",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Singapore"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Tyre",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Tyre"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Zanzibar",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Zanzibar"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Zurich",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "cities": [
-      "Zurich"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Almaty",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "cities": [
-      "Almaty"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Belgrade",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "cities": [
-      "Belgrade"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Budapest",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "cities": [
-      "Budapest"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Hanoi",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "cities": [
-      "Hanoi"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Sidon",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "cities": [
-      "Sidon"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Valletta",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "cities": [
-      "Valletta"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Kathmandu",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "cities": [
-      "Kathmandu"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Geneva",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "cities": [
-      "Geneva"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Jerusalem",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "cities": [
-      "Jerusalem"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "La Venta",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "cities": [
-      "La Venta"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Lhasa",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "cities": [
-      "Lhasa"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Vatican City",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "cities": [
-      "Vatican City"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   },
   {
     "name": "Wittenberg",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "cities": [
-      "Wittenberg"
-    ]
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "personality": "Friendly"
   }
 ]
