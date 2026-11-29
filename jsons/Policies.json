@@ -69,13 +69,16 @@
       }
     ],
     "uniques": [
-      "Gain [1000] [Gold]",
-      "Gain [500] [Culture]",
-      "[+10 Happiness] [in capital]",
-      "[+10 Culture] [in capital]",
-      "[+10 Science] [in capital]",
-      "[+10 Production] [in capital]",
-      "[+10 Food] [in capital]"
+      "Gain [2500] [Gold]",
+      "Gain [1000] [Culture]",
+      "Free [Great General] appears", 
+      "Free [Great General] appears", 
+      "Free [Great General] appears"
+      "[+25 Happiness] [in capital]",
+      "[+25 Culture] [in capital]",
+      "[+25 Science] [in capital]",
+      "[+25 Production] [in capital]",
+      "[+25 Food] [in capital]"
     ]
   },
   {
