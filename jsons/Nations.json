@@ -98,5 +98,205 @@
         "text": "Adasrep Federation is defined by the Omnipotent Policy: wise policy brings glory."
       }
     ]
+  },
+  {
+    "name": "Brussels",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Bucharest",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Florence",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Kabul",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Kathmandu",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Kuala Lumpur",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Milan",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Monaco",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Prague",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Yerevan",
+    "cityStateType": "Cultured",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Cape Town",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Manila",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Mombasa",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Quebec City",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Ragusa",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Rio de Janeiro",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Sydney",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Venice",
+    "cityStateType": "Maritime",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Antwerp",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Cahokia",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Colombo",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Genoa",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Hong Kong",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Singapore",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Tyre",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Zanzibar",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Zurich",
+    "cityStateType": "Mercantile",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Almaty",
+    "cityStateType": "Militaristic",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Belgrade",
+    "cityStateType": "Militaristic",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Budapest",
+    "cityStateType": "Militaristic",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Hanoi",
+    "cityStateType": "Militaristic",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Sidon",
+    "cityStateType": "Militaristic",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Valletta",
+    "cityStateType": "Militaristic",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Bratislava",
+    "cityStateType": "Religious",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Geneva",
+    "cityStateType": "Religious",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Jerusalem",
+    "cityStateType": "Religious",
+    "personality": "Friendly"
+  },
+  {
+    "name": "La Venta",
+    "cityStateType": "Religious",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Lhasa",
+    "cityStateType": "Religious",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Vatican City",
+    "cityStateType": "Religious",
+    "personality": "Friendly"
+  },
+  {
+    "name": "Wittenberg",
+    "cityStateType": "Religious",
+    "personality": "Friendly"
   }
 ]
