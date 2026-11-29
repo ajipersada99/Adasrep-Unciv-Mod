@@ -105,6 +105,16 @@
     "personality": "Friendly",
     "cities": [
       "Brussels"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      99,
+      99
     ]
   },
   {
@@ -113,6 +123,16 @@
     "personality": "Friendly",
     "cities": [
       "Bucharest"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      138,
+      235
     ]
   },
   {
@@ -121,6 +141,16 @@
     "personality": "Friendly",
     "cities": [
       "Florence"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      178,
+      235,
+      99
     ]
   },
   {
@@ -129,6 +159,16 @@
     "personality": "Friendly",
     "cities": [
       "Kabul"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      99,
+      218
     ]
   },
   {
@@ -137,6 +177,16 @@
     "personality": "Friendly",
     "cities": [
       "Kuala Lumpur"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      235,
+      212
     ]
   },
   {
@@ -145,6 +195,16 @@
     "personality": "Friendly",
     "cities": [
       "Milan"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      172,
+      99
     ]
   },
   {
@@ -153,6 +213,16 @@
     "personality": "Friendly",
     "cities": [
       "Monaco"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      132,
+      99,
+      235
     ]
   },
   {
@@ -161,6 +231,16 @@
     "personality": "Friendly",
     "cities": [
       "Prague"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      104,
+      235,
+      99
     ]
   },
   {
@@ -169,6 +249,16 @@
     "personality": "Friendly",
     "cities": [
       "Yerevan"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      99,
+      144
     ]
   },
   {
@@ -177,6 +267,16 @@
     "personality": "Friendly",
     "cities": [
       "Bratislava"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      184,
+      235
     ]
   },
   {
@@ -185,6 +285,16 @@
     "personality": "Friendly",
     "cities": [
       "Cape Town"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      223,
+      235,
+      99
     ]
   },
   {
@@ -193,6 +303,16 @@
     "personality": "Friendly",
     "cities": [
       "Manila"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      206,
+      99,
+      235
     ]
   },
   {
@@ -201,6 +321,16 @@
     "personality": "Friendly",
     "cities": [
       "Mombasa"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      235,
+      166
     ]
   },
   {
@@ -209,6 +339,16 @@
     "personality": "Friendly",
     "cities": [
       "Quebec City"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      127,
+      99
     ]
   },
   {
@@ -217,6 +357,16 @@
     "personality": "Friendly",
     "cities": [
       "Ragusa"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      110,
+      235
     ]
   },
   {
@@ -225,6 +375,16 @@
     "personality": "Friendly",
     "cities": [
       "Rio de Janeiro"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      150,
+      235,
+      99
     ]
   },
   {
@@ -233,6 +393,16 @@
     "personality": "Friendly",
     "cities": [
       "Sydney"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      99,
+      190
     ]
   },
   {
@@ -241,6 +411,16 @@
     "personality": "Friendly",
     "cities": [
       "Venice"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      229,
+      235
     ]
   },
   {
@@ -249,6 +429,16 @@
     "personality": "Friendly",
     "cities": [
       "Antwerp"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      200,
+      99
     ]
   },
   {
@@ -257,6 +447,16 @@
     "personality": "Friendly",
     "cities": [
       "Cahokia"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      161,
+      99,
+      235
     ]
   },
   {
@@ -265,6 +465,16 @@
     "personality": "Friendly",
     "cities": [
       "Colombo"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      235,
+      121
     ]
   },
   {
@@ -273,6 +483,16 @@
     "personality": "Friendly",
     "cities": [
       "Genoa"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      99,
+      116
     ]
   },
   {
@@ -281,6 +501,16 @@
     "personality": "Friendly",
     "cities": [
       "Hong Kong"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      156,
+      235
     ]
   },
   {
@@ -289,6 +519,16 @@
     "personality": "Friendly",
     "cities": [
       "Singapore"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      195,
+      235,
+      99
     ]
   },
   {
@@ -297,6 +537,16 @@
     "personality": "Friendly",
     "cities": [
       "Tyre"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      234,
+      99,
+      235
     ]
   },
   {
@@ -305,6 +555,16 @@
     "personality": "Friendly",
     "cities": [
       "Zanzibar"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      235,
+      194
     ]
   },
   {
@@ -313,6 +573,16 @@
     "personality": "Friendly",
     "cities": [
       "Zurich"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      155,
+      99
     ]
   },
   {
@@ -321,6 +591,16 @@
     "personality": "Friendly",
     "cities": [
       "Almaty"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      115,
+      99,
+      235
     ]
   },
   {
@@ -329,6 +609,16 @@
     "personality": "Friendly",
     "cities": [
       "Belgrade"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      122,
+      235,
+      99
     ]
   },
   {
@@ -337,6 +627,16 @@
     "personality": "Friendly",
     "cities": [
       "Budapest"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      99,
+      161
     ]
   },
   {
@@ -345,6 +645,16 @@
     "personality": "Friendly",
     "cities": [
       "Hanoi"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      201,
+      235
     ]
   },
   {
@@ -353,6 +663,16 @@
     "personality": "Friendly",
     "cities": [
       "Sidon"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      228,
+      99
     ]
   },
   {
@@ -361,6 +681,16 @@
     "personality": "Friendly",
     "cities": [
       "Valletta"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      189,
+      99,
+      235
     ]
   },
   {
@@ -369,6 +699,16 @@
     "personality": "Friendly",
     "cities": [
       "Kathmandu"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      235,
+      149
     ]
   },
   {
@@ -377,6 +717,16 @@
     "personality": "Friendly",
     "cities": [
       "Geneva"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      109,
+      99
     ]
   },
   {
@@ -385,6 +735,16 @@
     "personality": "Friendly",
     "cities": [
       "Jerusalem"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      127,
+      235
     ]
   },
   {
@@ -393,6 +753,16 @@
     "personality": "Friendly",
     "cities": [
       "La Venta"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      167,
+      235,
+      99
     ]
   },
   {
@@ -401,6 +771,16 @@
     "personality": "Friendly",
     "cities": [
       "Lhasa"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      99,
+      207
     ]
   },
   {
@@ -409,6 +789,16 @@
     "personality": "Friendly",
     "cities": [
       "Vatican City"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      99,
+      235,
+      223
     ]
   },
   {
@@ -417,6 +807,16 @@
     "personality": "Friendly",
     "cities": [
       "Wittenberg"
+    ],
+    "outerColor": [
+      0,
+      0,
+      0
+    ],
+    "innerColor": [
+      235,
+      183,
+      99
     ]
   }
 ]
