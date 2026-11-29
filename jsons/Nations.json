@@ -102,201 +102,321 @@
   {
     "name": "Brussels",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Brussels"
+    ]
   },
   {
     "name": "Bucharest",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Bucharest"
+    ]
   },
   {
     "name": "Florence",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Florence"
+    ]
   },
   {
     "name": "Kabul",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
-  },
-  {
-    "name": "Kathmandu",
-    "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Kabul"
+    ]
   },
   {
     "name": "Kuala Lumpur",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Kuala Lumpur"
+    ]
   },
   {
     "name": "Milan",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Milan"
+    ]
   },
   {
     "name": "Monaco",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Monaco"
+    ]
   },
   {
     "name": "Prague",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Prague"
+    ]
   },
   {
     "name": "Yerevan",
     "cityStateType": "Cultured",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Yerevan"
+    ]
+  },
+  {
+    "name": "Bratislava",
+    "cityStateType": "Cultured",
+    "personality": "Friendly",
+    "cities": [
+      "Bratislava"
+    ]
   },
   {
     "name": "Cape Town",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Cape Town"
+    ]
   },
   {
     "name": "Manila",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Manila"
+    ]
   },
   {
     "name": "Mombasa",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Mombasa"
+    ]
   },
   {
     "name": "Quebec City",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Quebec City"
+    ]
   },
   {
     "name": "Ragusa",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Ragusa"
+    ]
   },
   {
     "name": "Rio de Janeiro",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Rio de Janeiro"
+    ]
   },
   {
     "name": "Sydney",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Sydney"
+    ]
   },
   {
     "name": "Venice",
     "cityStateType": "Maritime",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Venice"
+    ]
   },
   {
     "name": "Antwerp",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Antwerp"
+    ]
   },
   {
     "name": "Cahokia",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Cahokia"
+    ]
   },
   {
     "name": "Colombo",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Colombo"
+    ]
   },
   {
     "name": "Genoa",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Genoa"
+    ]
   },
   {
     "name": "Hong Kong",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Hong Kong"
+    ]
   },
   {
     "name": "Singapore",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Singapore"
+    ]
   },
   {
     "name": "Tyre",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Tyre"
+    ]
   },
   {
     "name": "Zanzibar",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Zanzibar"
+    ]
   },
   {
     "name": "Zurich",
     "cityStateType": "Mercantile",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Zurich"
+    ]
   },
   {
     "name": "Almaty",
     "cityStateType": "Militaristic",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Almaty"
+    ]
   },
   {
     "name": "Belgrade",
     "cityStateType": "Militaristic",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Belgrade"
+    ]
   },
   {
     "name": "Budapest",
     "cityStateType": "Militaristic",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Budapest"
+    ]
   },
   {
     "name": "Hanoi",
     "cityStateType": "Militaristic",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Hanoi"
+    ]
   },
   {
     "name": "Sidon",
     "cityStateType": "Militaristic",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Sidon"
+    ]
   },
   {
     "name": "Valletta",
     "cityStateType": "Militaristic",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Valletta"
+    ]
   },
   {
-    "name": "Bratislava",
+    "name": "Kathmandu",
     "cityStateType": "Religious",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Kathmandu"
+    ]
   },
   {
     "name": "Geneva",
     "cityStateType": "Religious",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Geneva"
+    ]
   },
   {
     "name": "Jerusalem",
     "cityStateType": "Religious",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Jerusalem"
+    ]
   },
   {
     "name": "La Venta",
     "cityStateType": "Religious",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "La Venta"
+    ]
   },
   {
     "name": "Lhasa",
     "cityStateType": "Religious",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Lhasa"
+    ]
   },
   {
     "name": "Vatican City",
     "cityStateType": "Religious",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Vatican City"
+    ]
   },
   {
     "name": "Wittenberg",
     "cityStateType": "Religious",
-    "personality": "Friendly"
+    "personality": "Friendly",
+    "cities": [
+      "Wittenberg"
+    ]
   }
 ]
