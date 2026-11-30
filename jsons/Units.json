@@ -12,7 +12,8 @@
         "promotions": [
             "Ignore terrain cost",
             "Medic",
-            "Medic II"
+            "Medic II",
+            "March"
         ],
         "uniques": [
             "Can move immediately once bought",
