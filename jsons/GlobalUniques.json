@@ -2,9 +2,6 @@
   "name": "GlobalUniques",
   "uniques": [
     "Can build [All] improvements at a [+200]% rate",
-    "[+10 Food, +10 Production, +10 Gold, +10 Science, +10 Culture, +10 Happiness] from every [Palace]",
-    "[+4 Food, +2 Production] from [Camp] tiles",
-    "[+4 Food, +2 Gold] from [Pasture] tiles",
-    "[+5 Production, +2 Gold] from [Quarry] tiles"
+    "[+10 Food, +10 Production, +10 Gold, +10 Science, +10 Culture, +10 Happiness] from every [Palace]"
   ]
 }
