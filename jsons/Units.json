@@ -4,7 +4,7 @@
         "unitType": "Scout",
         "uniqueTo": "Adasrep Federation",
         "replaces": "Scout",
-        "movement": 5,
+        "movement": 7,
         "strength": 5,
         "cost": 25,
         "requiredTech": "Agriculture",
@@ -17,8 +17,7 @@
         "uniques": [
             "Can move immediately once bought",
             "[+250]% Strength",
-            "[3] Sight", 
-            "[5] Movement",
+            "[+3] Sight",
             "Can see over obstacles",
             "Can move after attacking"
         ],
