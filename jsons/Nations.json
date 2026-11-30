@@ -35,12 +35,13 @@
       "[-15]% Culture cost of adopting new Policies",
       "[-15]% Culture cost of natural border growth [in all cities]",
       "No damage penalty for wounded units <for [non-[Air]] units>",
-      "[+2] Sight <for [{Military} {Land}] units>",
-      "[+3] Sight <for [{Military} {Water}] units>",
+      "[+1] Sight <for [{Military} {Land}] units>",
+      "[+2] Sight <for [{Military} {Water}] units>",
+      "New [Scout] units start with [100] XP [in all cities]"
       "Enables embarkation for land units",
       "Enables [All] units to enter ocean tiles",
       "[-50]% Gold cost of acquiring tiles [in all cities]",
-      "[+4] Movement"
+      "[+3] Movement"
     ],
     "cities": [
       "Centralia",
