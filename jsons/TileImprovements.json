@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Camp",
+    "food": 4,
+    "production": 2
+  },
+  {
+    "name": "Pasture",
+    "food": 4,
+    "gold": 2
+  },
+  {
+    "name": "Quarry",
+    "production": 5,
+    "gold": 2
+  }
+]
