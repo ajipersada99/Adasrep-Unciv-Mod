@@ -10,7 +10,9 @@
         "requiredTech": "Agriculture",
         "upgradesTo": "Archer",
         "promotions": [
-            "Ignore terrain cost"
+            "Ignore terrain cost",
+            "Medic",
+            "Medic II"
         ],
         "uniques": [
             "Can move immediately once bought",
