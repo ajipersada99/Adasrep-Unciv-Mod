@@ -7,7 +7,7 @@
     "hurryCostModifier": 25,
     "maintenance": 1,
     "uniques": [
-      "New [Military] units start with [8500] XP [in this city]",
+      "New [Military] units start with [7500] XP [in this city]",
       "All newly-trained [Military] units [in this city] receive the [Rejuvenation] promotion",
       "All newly-trained [Military] units [in this city] receive the [March] promotion",
       "All newly-trained [Military] units [in this city] receive the [Command] promotion",
@@ -53,7 +53,7 @@
   {
     "name": "Energy Blaster",
     "cost": 2500,
-    "cityStrength": 100,
+    "cityStrength": 50,
     "maintenance": 1000,
     "requiredTech": "Particle Physics",
     "civilopediaText": [
@@ -65,7 +65,7 @@
   {
     "name": "Nano Shield",
     "cost": 2500,
-    "cityHealth": 1000,
+    "cityHealth": 500,
     "maintenance": 1000,
     "requiredTech": "Nanotechnology",
     "civilopediaText": [
@@ -99,13 +99,13 @@
   {
     "name": "Gotong Royong",
     "cost": 300,
-    "happiness": 3,
-    "maintenance": 3,
+    "happiness": 5,
+    "maintenance": 10,
     "requiredTech": "Akulturasi Masyarakat",
     "percentStatBonus": {
-      "production": 15,
+      "production": 10,
       "food": 10,
-      "gold": 5
+      "gold": 10
     },
     "civilopediaText": [
       {
