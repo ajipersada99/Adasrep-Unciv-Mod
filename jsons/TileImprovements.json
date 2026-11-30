@@ -51,5 +51,20 @@
       "Pillaging this improvement yields approximately [+13 Gold]"
     ],
     "shortcutKey": "Q"
+  },
+  {
+    "name": "Mine",
+    "type": "Improvement",
+    "production": 2,
+    "gold": 2,
+    "turnsToBuild": 6,
+    "techRequired": "Mining",
+    "uniques": [
+      "Improvement",
+      "[+1 Production] <after discovering [Chemistry]>",
+      "[+1 Production] <after discovering [Robotics]>",
+      "Pillaging this improvement yields approximately [+13 Gold]"
+    ],
+    "shortcutKey": "M"
   }
 ]
