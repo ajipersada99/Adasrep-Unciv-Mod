@@ -14,8 +14,8 @@
   {
     "name": "Hold the Line",
     "uniques": [
-      "[+50]% Strength <when attacking>",
-      "[+200]% Strength <when defending>"
+      "[+25]% Strength <when attacking>",
+      "[+100]% Strength <when defending>"
     ],
     "civilopediaText": [
       {
@@ -26,8 +26,8 @@
   {
     "name": "Command",
     "uniques": [
-      "[+200]% Strength <when attacking>",
-      "[+50]% Strength <when defending>"
+      "[+100]% Strength <when attacking>",
+      "[+25]% Strength <when defending>"
     ],
     "civilopediaText": [
       {
