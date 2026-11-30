@@ -1,5 +1,9 @@
-
 [
+  {
+    "name": "Palace",
+    "cityStrength": 10,
+    "cityHealth": 50
+  },
   {
     "name": "Baricade",
     "replaces": "Barracks",
@@ -18,7 +22,7 @@
     "requiredTech": "Bronze Working",
     "civilopediaText": [
       {
-        "text": "A fortified military training complex of the Adasrep Federation. Newly trained military units begin with 8,500 XP and receive the designated promotions."
+        "text": "A fortified military training complex of the Adasrep Federation. Newly trained military units begin with 7,500 XP and receive the designated promotions."
       }
     ]
   },
