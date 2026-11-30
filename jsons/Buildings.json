@@ -25,7 +25,7 @@
   {
     "name": "Balai Kesejahteraan",
     "cost": 300,
-    "happiness": 25,
+    "happiness": 20,
     "hurryCostModifier": 25,
     "maintenance": 5,
     "requiredTech": "Archery"
