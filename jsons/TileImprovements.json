@@ -1,17 +1,56 @@
 [
   {
     "name": "Camp",
-    "food": 2,
-    "production": 2
+    "type": "Improvement",
+    "food": 4,
+    "production": 2,
+    "gold": 2,
+    "turnsToBuild": 7,
+    "techRequired": "Trapping",
+    "uniques": [
+      "Improvement",
+      "[+1 Food] from [Fresh water] tiles <after discovering [Civil Service]>",
+      "[+1 Food] <after discovering [Fertilizer]>",
+      "Does not need removal of [Forest]",
+      "Does not need removal of [Jungle]",
+      "Does not need removal of [Marsh]",
+      "[+1 Gold] <after discovering [Economics]>",
+      "Can only be built to improve a resource",
+      "Pillaging this improvement yields approximately [+13 Gold]"
+    ],
+    "shortcutKey": "C"
   },
   {
     "name": "Pasture",
-    "food": 2,
-    "gold": 2
+    "type": "Improvement",
+    "food": 4,
+    "gold": 4,
+    "turnsToBuild": 8,
+    "techRequired": "Animal Husbandry",
+    "uniques": [
+      "Improvement",
+      "[+1 Food] from [Fresh water] tiles <after discovering [Civil Service]>",
+      "[+1 Food] <after discovering [Fertilizer]>",
+      "[+1 Gold] <after discovering [Economics]>",
+      "Can only be built to improve a resource",
+      "Pillaging this improvement yields approximately [+13 Gold]"
+    ],
+    "shortcutKey": "P"
   },
   {
     "name": "Quarry",
-    "production": 2,
-    "gold": 2
+    "type": "Improvement",
+    "production": 5,
+    "gold": 3,
+    "turnsToBuild": 8,
+    "techRequired": "Masonry",
+    "uniques": [
+      "Improvement",
+      "[+1 Production] <after discovering [Steam Power]>",
+      "[+1 Production] <after discovering [Lasers]>",
+      "Can only be built to improve a resource",
+      "Pillaging this improvement yields approximately [+13 Gold]"
+    ],
+    "shortcutKey": "Q"
   }
 ]
