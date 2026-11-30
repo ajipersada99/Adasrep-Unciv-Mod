@@ -39,6 +39,7 @@
       "[+3] Sight <for [{Military} {Water}] units>",
       "Enables embarkation for land units",
       "Enables [All] units to enter ocean tiles",
+      "[-50]% Gold cost of acquiring tiles [in all cities]",
       "[+4] Movement"
     ],
     "cities": [
