@@ -69,5 +69,150 @@
       "Pillaging this improvement yields approximately [+13 Gold]"
     ],
     "shortcutKey": "M"
+  },
+  {
+    "name": "Academy",
+    "type": "Improvement",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "science": 2,
+    "uniques": [
+      "Improvement",
+      "Great Improvement",
+      "Improves [all] resource in this tile",
+      "Removes removable features when built",
+      "Will not be replaced by automated units",
+      "Tile provides yield without assigned population",
+      "[+2 Science] <during the [Ancient era]> <hidden from users>",
+      "[+4 Science] <during the [Classical era]> <hidden from users>",
+      "[+6 Science] <during the [Medieval era]> <hidden from users>",
+      "[+8 Science] <during the [Renaissance era]> <hidden from users>",
+      "[+10 Science] <during the [Industrial era]> <hidden from users>",
+      "[+12 Science] <during the [Modern era]> <hidden from users>",
+      "[+14 Science] <during the [Atomic era]> <hidden from users>",
+      "[+16 Science] <during the [Information era]> <hidden from users>",
+      "[+18 Science] <during the [Future era]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Landmark",
+    "type": "Improvement",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "culture": 2,
+    "uniques": [
+      "Improvement",
+      "Great Improvement",
+      "Improves [all] resource in this tile",
+      "Removes removable features when built",
+      "Will not be replaced by automated units",
+      "Tile provides yield without assigned population",
+      "[+2 Culture] <during the [Ancient era]> <hidden from users>",
+      "[+4 Culture] <during the [Classical era]> <hidden from users>",
+      "[+6 Culture] <during the [Medieval era]> <hidden from users>",
+      "[+8 Culture] <during the [Renaissance era]> <hidden from users>",
+      "[+10 Culture] <during the [Industrial era]> <hidden from users>",
+      "[+12 Culture] <during the [Modern era]> <hidden from users>",
+      "[+14 Culture] <during the [Atomic era]> <hidden from users>",
+      "[+16 Culture] <during the [Information era]> <hidden from users>",
+      "[+18 Culture] <during the [Future era]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Manufactory",
+    "type": "Improvement",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "production": 2,
+    "uniques": [
+      "Improvement",
+      "Great Improvement",
+      "Improves [all] resource in this tile",
+      "Removes removable features when built",
+      "Will not be replaced by automated units",
+      "Tile provides yield without assigned population",
+      "[+2 Production] <during the [Ancient era]> <hidden from users>",
+      "[+4 Production] <during the [Classical era]> <hidden from users>",
+      "[+6 Production] <during the [Medieval era]> <hidden from users>",
+      "[+8 Production] <during the [Renaissance era]> <hidden from users>",
+      "[+10 Production] <during the [Industrial era]> <hidden from users>",
+      "[+12 Production] <during the [Modern era]> <hidden from users>",
+      "[+14 Production] <during the [Atomic era]> <hidden from users>",
+      "[+16 Production] <during the [Information era]> <hidden from users>",
+      "[+18 Production] <during the [Future era]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Customs house",
+    "type": "Improvement",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "gold": 2,
+    "uniques": [
+      "Improvement",
+      "Great Improvement",
+      "Improves [all] resource in this tile",
+      "Removes removable features when built",
+      "Will not be replaced by automated units",
+      "Tile provides yield without assigned population",
+      "[+2 Gold] <during the [Ancient era]> <hidden from users>",
+      "[+4 Gold] <during the [Classical era]> <hidden from users>",
+      "[+6 Gold] <during the [Medieval era]> <hidden from users>",
+      "[+8 Gold] <during the [Renaissance era]> <hidden from users>",
+      "[+10 Gold] <during the [Industrial era]> <hidden from users>",
+      "[+12 Gold] <during the [Modern era]> <hidden from users>",
+      "[+14 Gold] <during the [Atomic era]> <hidden from users>",
+      "[+16 Gold] <during the [Information era]> <hidden from users>",
+      "[+18 Gold] <during the [Future era]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Holy site",
+    "type": "Improvement",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "faith": 2,
+    "uniques": [
+      "Improvement",
+      "Great Improvement",
+      "Improves [all] resource in this tile",
+      "Removes removable features when built",
+      "Will not be replaced by automated units",
+      "Tile provides yield without assigned population",
+      "[+2 Faith] <during the [Ancient era]> <hidden from users>",
+      "[+4 Faith] <during the [Classical era]> <hidden from users>",
+      "[+6 Faith] <during the [Medieval era]> <hidden from users>",
+      "[+8 Faith] <during the [Renaissance era]> <hidden from users>",
+      "[+10 Faith] <during the [Industrial era]> <hidden from users>",
+      "[+12 Faith] <during the [Modern era]> <hidden from users>",
+      "[+14 Faith] <during the [Atomic era]> <hidden from users>",
+      "[+16 Faith] <during the [Information era]> <hidden from users>",
+      "[+18 Faith] <during the [Future era]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Citadel",
+    "type": "Improvement",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "uniques": [
+      "Great Improvement",
+      "Improvement",
+      "Improves [all] resource in this tile",
+      "Gives a defensive bonus of [100]%",
+      "Adjacent enemy units ending their turn take [25] damage",
+      "Can be built just outside your borders",
+      "Unpillagable",
+      "Gain control over [all] tiles in a [1]-tile radius",
+      "Removes removable features when built",
+      "Will not be replaced by automated units",
+      "Tile provides yield without assigned population"
+    ]
   }
 ]
