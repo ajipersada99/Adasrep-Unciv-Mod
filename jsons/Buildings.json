@@ -1,8 +1,14 @@
 [
   {
     "name": "Palace",
+    "isNationalWonder": true,
+    "cost": 1,
     "cityStrength": 10,
-    "cityHealth": 50
+    "cityHealth": 50,
+    "uniques": [
+      "Indicates the capital city",
+      "Moves to new capital when capital changes"
+    ]
   },
   {
     "name": "Baricade",
