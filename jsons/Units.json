@@ -11,10 +11,11 @@
         "upgradesTo": "Archer",
         "promotions": [
             "Ignore terrain cost"
+            "Hold the Line"
         ],
         "uniques": [
             "Can move immediately once bought",
-            "[+1000]% Strength",
+            "[+250]% Strength",
             "Can see over obstacles"
         ],
         "attackSound": "nonmetalhit",
