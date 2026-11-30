@@ -11,12 +11,12 @@
         "upgradesTo": "Archer",
         "promotions": [
             "Ignore terrain cost"
-            "Hold the Line"
         ],
         "uniques": [
             "Can move immediately once bought",
             "[+250]% Strength",
-            "Can see over obstacles"
+            "Can see over obstacles",
+            "Can move after attacking"
         ],
         "attackSound": "nonmetalhit",
         "civilopediaText": [
