@@ -55,6 +55,9 @@
   {
     "name": "Mine",
     "type": "Improvement",
+    "terrainsCanBeBuiltOn": [
+      "Hill"
+    ],
     "production": 2,
     "gold": 2,
     "turnsToBuild": 6,
