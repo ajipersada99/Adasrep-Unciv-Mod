@@ -17,7 +17,8 @@
         "uniques": [
             "Can move immediately once bought",
             "[+250]% Strength",
-            "[+3] Sight"
+            "[+3] Sight", 
+            "[+5] Movement",
             "Can see over obstacles",
             "Can move after attacking"
         ],
