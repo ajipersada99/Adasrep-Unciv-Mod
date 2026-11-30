@@ -3,7 +3,7 @@
     "name": "Rapid Fire",
     "uniques": [
       "[5] Range",
-      "[10] additional attacks per turn"
+      "[15] additional attacks per turn"
     ],
     "civilopediaText": [
       {
@@ -14,8 +14,8 @@
   {
     "name": "Hold the Line",
     "uniques": [
-      "[+200]% Strength <when attacking>",
-      "[+500]% Strength <when defending>"
+      "[+50]% Strength <when attacking>",
+      "[+200]% Strength <when defending>"
     ],
     "civilopediaText": [
       {
@@ -26,8 +26,8 @@
   {
     "name": "Command",
     "uniques": [
-      "[+500]% Strength <when attacking>",
-      "[+200]% Strength <when defending>"
+      "[+200]% Strength <when attacking>",
+      "[+50]% Strength <when defending>"
     ],
     "civilopediaText": [
       {
@@ -38,8 +38,8 @@
   {
     "name": "Conquer",
     "uniques": [
-      "Heals [50] damage if it kills a unit",
-      "May capture killed [Military] units <with [85]% chance>"
+      "Heals [25] damage if it kills a unit",
+      "May capture killed [Military] units <with [75]% chance>"
     ],
     "civilopediaText": [
       {
@@ -50,8 +50,8 @@
   {
     "name": "Search and Find",
     "uniques": [
-      "[10] Movement",
-      "[5] Sight"
+      "[5] Movement",
+      "[3] Sight"
     ],
     "civilopediaText": [
       {
@@ -62,19 +62,19 @@
   {
     "name": "Orang Suci",
     "uniques": [
-      "<[25] additional time(s)> Can Spread Religion"
+      "<[10] additional time(s)> Can Spread Religion"
     ]
   },
   {
     "name": "Nationalism",
     "uniques": [
-      "[+100]% Strength <when fighting in [Friendly Land] tiles>"
+      "[+50]% Strength <when fighting in [Friendly Land] tiles>"
     ]
   },
   {
     "name": "Intervention",
     "uniques": [
-      "[+100]% Strength <when fighting in [Enemy Land] tiles>"
+      "[+50]% Strength <when fighting in [Enemy Land] tiles>"
     ]
   }
 ]
