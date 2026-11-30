@@ -65,6 +65,7 @@
         "name": "Peradaban Complete",
         "uniques": [
           "[+50]% Golden Age length"
+          "Free [Great Person] appears"
         ]
       }
     ],
@@ -74,11 +75,11 @@
       "Free [Great General] appears", 
       "Free [Great General] appears", 
       "Free [Great General] appears"
-      "[+25 Happiness] [in capital]",
-      "[+25 Culture] [in capital]",
-      "[+25 Science] [in capital]",
-      "[+25 Production] [in capital]",
-      "[+25 Food] [in capital]"
+      "[+5 Happiness] [in capital]",
+      "[+5 Culture] [in capital]",
+      "[+5 Science] [in capital]",
+      "[+5 Production] [in capital]",
+      "[+5 Food] [in capital]"
     ]
   },
   {
