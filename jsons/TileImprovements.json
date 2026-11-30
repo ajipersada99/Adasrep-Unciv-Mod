@@ -2,9 +2,8 @@
   {
     "name": "Camp",
     "type": "Improvement",
-    "food": 4,
+    "food": 2,
     "production": 2,
-    "gold": 2,
     "turnsToBuild": 7,
     "techRequired": "Trapping",
     "uniques": [
@@ -23,8 +22,8 @@
   {
     "name": "Pasture",
     "type": "Improvement",
-    "food": 4,
-    "gold": 4,
+    "food": 2,
+    "gold": 2,
     "turnsToBuild": 8,
     "techRequired": "Animal Husbandry",
     "uniques": [
@@ -40,8 +39,8 @@
   {
     "name": "Quarry",
     "type": "Improvement",
-    "production": 5,
-    "gold": 3,
+    "production": 2,
+    "gold": 2,
     "turnsToBuild": 8,
     "techRequired": "Masonry",
     "uniques": [
