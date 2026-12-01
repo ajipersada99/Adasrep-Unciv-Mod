@@ -79,7 +79,7 @@
         "uniqueTo": "Adasrep Federation",
         "replaces": "Worker",
         "movement": 3,
-        "cost": 70,
+        "cost": 35,
         "requiredTech": "Agriculture",
         "promotions": [
             "Ignore terrain cost"
