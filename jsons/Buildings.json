@@ -146,9 +146,6 @@
     "cost": 75,
     "science": 2,
     "maintenance": 1,
-    "specialistSlots": {
-      "Scientist": 1
-    },
     "requiredTech": "Writing",
     "uniques": [
       "[+1 Science] per [2] population [in this city]"
