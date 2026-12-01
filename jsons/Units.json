@@ -1,3 +1,4 @@
+
 [
     {
         "name": "Pengintai Elit",
@@ -72,20 +73,21 @@
             "Uncapturable"
         ]
     },
-{
-    "name": "Pekerja Keras",
-    "unitType": "Civilian",
-    "uniqueTo": "Adasrep Federation",
-    "replaces": "Worker",
-    "movement": 3,
-    "cost": 70,
-    "requiredTech": "Agriculture",
-    "promotions": [
-        "Ignore terrain cost"
-    ],
-    "uniques": [
-        "Can build [Land] improvements on tiles",
-        "Automation is a primary action",
-        "Can move immediately once bought"
-    ]
-}
+    {
+        "name": "Pekerja Keras",
+        "unitType": "Civilian",
+        "uniqueTo": "Adasrep Federation",
+        "replaces": "Worker",
+        "movement": 3,
+        "cost": 70,
+        "requiredTech": "Agriculture",
+        "promotions": [
+            "Ignore terrain cost"
+        ],
+        "uniques": [
+            "Can build [Land] improvements on tiles",
+            "Automation is a primary action",
+            "Can move immediately once bought"
+        ]
+    }
+]
