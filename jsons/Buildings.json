@@ -1,3 +1,4 @@
+
 [
   {
     "name": "Palace",
@@ -8,6 +9,16 @@
     "uniques": [
       "Indicates the capital city",
       "Moves to new capital when capital changes"
+    ]
+  },
+  {
+    "name": "Walls",
+    "cost": 75,
+    "cityStrength": 5,
+    "cityHealth": 75,
+    "requiredTech": "Masonry",
+    "uniques": [
+      "Destroyed when the city is captured"
     ]
   },
   {
