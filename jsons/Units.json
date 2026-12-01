@@ -73,10 +73,13 @@
         ]
     },
     {
-        "name": "Pekerja",
+        "name": "Pekerja Keras",
         "unitType": "Civilian",
+        "uniqueTo": "Adasrep Federation",
         "replaces": "Worker",
-        "movement": 2,
+        "movement": 3,
+        "promotions": [
+            "Ignore terrain cost",
         "uniques": [
             "Can move immediately once bought"
         ]
