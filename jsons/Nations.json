@@ -1,8 +1,11 @@
+
 [
   {
     "name": "Adasrep Federation",
     "leaderName": "Adzi",
     "preferredVictoryType": "Domination",
+    "startIntroPart1": "",
+    "startIntroPart2": "",
     "uniqueName": "Omnipotent Policy",
     "uniques": [
       "[+200]% [Production] [in all cities]",
@@ -37,11 +40,11 @@
       "No damage penalty for wounded units <for [non-[Air]] units>",
       "[+1] Sight <for [{Military} {Land}] units>",
       "[+2] Sight <for [{Military} {Water}] units>",
-      "New [Pengintai Elit] units start with [100] XP [in all cities]", 
+      "New [Pengintai Elit] units start with [100] XP [in all cities]",
       "Enables embarkation for land units",
       "Enables [All] units to enter ocean tiles",
       "[-50]% Gold cost of acquiring tiles [in all cities]",
-      "[+100]% Yield from every [Natural Wonder]", 
+      "[+100]% Yield from every [Natural Wonder]",
       "[+3] Movement"
     ],
     "cities": [
