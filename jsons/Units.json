@@ -79,7 +79,8 @@
         "replaces": "Worker",
         "movement": 3,
         "promotions": [
-            "Ignore terrain cost",
+            "Ignore terrain cost"
+        ],
         "uniques": [
             "Can move immediately once bought"
         ]
