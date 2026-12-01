@@ -43,7 +43,7 @@
     ],
     "civilopediaText": [
       {
-        "text": "Conquerors recover 50 HP after a kill and have a 85% chance to capture a killed military unit."
+        "text": "Conquerors recover 25 HP after a kill and have a 75% chance to capture a killed military unit."
       }
     ]
   },
