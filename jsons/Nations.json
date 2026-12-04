@@ -1,4 +1,3 @@
-
 [
   {
     "name": "Adasrep Federation",
@@ -16,7 +15,7 @@
       "[+100]% [Faith] [in all cities]",
       "[+50]% [Gold] [in all cities]",
       "[+25] Unit Supply per city",
-      "[-45]% enemy spy effectiveness <in cities with a [Constabulary]>",
+      "[-75]% enemy spy effectiveness <in cities with a [Constabulary]>",
       "Gain an extra spy <upon entering the [Renaissance era]>",
       "Gain an extra spy <upon entering the [Renaissance era]>",
       "Gain an extra spy <upon entering the [Renaissance era]>",
@@ -40,17 +39,18 @@
       "Free [Great General] appears",
       "[+100]% Strength <for [Embarked] units> <when defending>",
       "[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>",
+      "[+35]% Strength <for [Range] units> <when adjacent to a [Melee] unit>",
       "[-15]% Culture cost of adopting new Policies",
       "[-15]% Culture cost of natural border growth [in all cities]",
       "No damage penalty for wounded units <for [non-[Air]] units>",
-      "[+1] Sight <for [{Military} {Land}] units>",
-      "[+2] Sight <for [{Military} {Water}] units>",
+      "[+2] Sight <for [{Military} {Land}] units>",
+      "[+3] Sight <for [{Military} {Water}] units>",
       "New [Pengintai Elit] units start with [100] XP [in all cities]",
       "Enables embarkation for land units",
       "Enables [All] units to enter ocean tiles",
       "[-50]% Gold cost of acquiring tiles [in all cities]",
       "[+100]% Yield from every [Natural Wonder]",
-      "[+3] Movement"
+      "[+4] Movement"
     ],
     "cities": [
       "Centralia",
@@ -126,6 +126,9 @@
     "name": "Brussels",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Brussels"
     ],
@@ -144,6 +147,9 @@
     "name": "Bucharest",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Bucharest"
     ],
@@ -162,6 +168,9 @@
     "name": "Florence",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Florence"
     ],
@@ -180,6 +189,9 @@
     "name": "Kabul",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Kabul"
     ],
@@ -198,6 +210,9 @@
     "name": "Kuala Lumpur",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Kuala Lumpur"
     ],
@@ -216,6 +231,9 @@
     "name": "Milan",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Milan"
     ],
@@ -234,6 +252,9 @@
     "name": "Monaco",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Monaco"
     ],
@@ -252,6 +273,9 @@
     "name": "Prague",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Prague"
     ],
@@ -270,6 +294,9 @@
     "name": "Yerevan",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Yerevan"
     ],
@@ -288,6 +315,9 @@
     "name": "Bratislava",
     "cityStateType": "Cultured",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Bratislava"
     ],
@@ -306,6 +336,9 @@
     "name": "Cape Town",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Cape Town"
     ],
@@ -324,6 +357,9 @@
     "name": "Manila",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Manila"
     ],
@@ -342,6 +378,9 @@
     "name": "Mombasa",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Mombasa"
     ],
@@ -360,6 +399,9 @@
     "name": "Quebec City",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Quebec City"
     ],
@@ -378,6 +420,9 @@
     "name": "Ragusa",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Ragusa"
     ],
@@ -396,6 +441,9 @@
     "name": "Rio de Janeiro",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Rio de Janeiro"
     ],
@@ -414,6 +462,9 @@
     "name": "Sydney",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Sydney"
     ],
@@ -432,6 +483,9 @@
     "name": "Venice",
     "cityStateType": "Maritime",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Venice"
     ],
@@ -450,6 +504,9 @@
     "name": "Antwerp",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Antwerp"
     ],
@@ -468,6 +525,9 @@
     "name": "Cahokia",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Cahokia"
     ],
@@ -486,6 +546,9 @@
     "name": "Colombo",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Colombo"
     ],
@@ -504,6 +567,9 @@
     "name": "Genoa",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Genoa"
     ],
@@ -522,6 +588,9 @@
     "name": "Hong Kong",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Hong Kong"
     ],
@@ -540,6 +609,9 @@
     "name": "Singapore",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Singapore"
     ],
@@ -558,6 +630,9 @@
     "name": "Tyre",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Tyre"
     ],
@@ -576,6 +651,9 @@
     "name": "Zanzibar",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Zanzibar"
     ],
@@ -594,6 +672,9 @@
     "name": "Zurich",
     "cityStateType": "Mercantile",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Zurich"
     ],
@@ -612,6 +693,9 @@
     "name": "Almaty",
     "cityStateType": "Militaristic",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Almaty"
     ],
@@ -630,6 +714,9 @@
     "name": "Belgrade",
     "cityStateType": "Militaristic",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Belgrade"
     ],
@@ -648,6 +735,9 @@
     "name": "Budapest",
     "cityStateType": "Militaristic",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Budapest"
     ],
@@ -666,6 +756,9 @@
     "name": "Hanoi",
     "cityStateType": "Militaristic",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Hanoi"
     ],
@@ -684,6 +777,9 @@
     "name": "Sidon",
     "cityStateType": "Militaristic",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Sidon"
     ],
@@ -702,6 +798,9 @@
     "name": "Valletta",
     "cityStateType": "Militaristic",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Valletta"
     ],
@@ -720,6 +819,9 @@
     "name": "Kathmandu",
     "cityStateType": "Religious",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Kathmandu"
     ],
@@ -738,6 +840,9 @@
     "name": "Geneva",
     "cityStateType": "Religious",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Geneva"
     ],
@@ -756,6 +861,9 @@
     "name": "Jerusalem",
     "cityStateType": "Religious",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Jerusalem"
     ],
@@ -774,6 +882,9 @@
     "name": "La Venta",
     "cityStateType": "Religious",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "La Venta"
     ],
@@ -792,6 +903,9 @@
     "name": "Lhasa",
     "cityStateType": "Religious",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Lhasa"
     ],
@@ -810,6 +924,9 @@
     "name": "Vatican City",
     "cityStateType": "Religious",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Vatican City"
     ],
@@ -828,6 +945,9 @@
     "name": "Wittenberg",
     "cityStateType": "Religious",
     "personality": "Friendly",
+    "uniques": [
+      "Cannot build [Military] units"
+    ],
     "cities": [
       "Wittenberg"
     ],
