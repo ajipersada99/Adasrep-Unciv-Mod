@@ -39,7 +39,7 @@
       "Free [Great General] appears",
       "[+100]% Strength <for [Embarked] units> <when defending>",
       "[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>",
-      "[+50]% Strength <for [Ranged] units> <when adjacent to a [Melee] unit>",
+      "[+35]% Strength <for [Ranged] units> <when adjacent to a [Melee] unit>",
       "[-15]% Culture cost of adopting new Policies",
       "[-15]% Culture cost of natural border growth [in all cities]",
       "No damage penalty for wounded units <for [non-[Air]] units>",
