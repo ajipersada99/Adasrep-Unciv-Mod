@@ -34,7 +34,7 @@
       "All newly-trained [Military] units [in this city] receive the [Conquer] promotion",
       "All newly-trained [Military] units [in this city] receive the [Search and Find] promotion",
       "All newly-trained [Military] units [in this city] receive the [Speed Loaders] promotion",
-      "All newly-trained [Military] units [in this city] receive the [Belajar Cepat] promotion",
+      "All newly-trained [Military] units [in this city] receive the [Quick Study] promotion",
       "Destroyed when the city is captured"
     ],
     "requiredTech": "Bronze Working",
@@ -64,7 +64,7 @@
     "uniques": [
       "Free [Great Prophet] appears",
       "All newly-trained [Great Prophet] units [in this city] receive the [Orang Suci] promotion",
-      "[+250]% Natural religion spread [in all cities]"
+      "[+200]% Natural religion spread [in all cities]"
     ],
     "civilopediaText": [
       {
@@ -139,14 +139,14 @@
     "name": "Money Laundry",
     "cost": 500,
     "happiness": 10,
-    "maintenance": 1000,
+    "maintenance": 500,
     "requiredTech": "Akulturasi Masyarakat"
   },
   {
     "name": "Library",
     "cost": 75,
     "science": 2,
-    "maintenance": 2,
+    "maintenance": 1,
     "requiredTech": "Writing",
     "uniques": [
       "[+1 Science] per [2] population [in this city]"
