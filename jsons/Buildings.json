@@ -1,4 +1,3 @@
-
 [
   {
     "name": "Palace",
@@ -34,6 +33,8 @@
       "All newly-trained [Military] units [in this city] receive the [Command] promotion",
       "All newly-trained [Military] units [in this city] receive the [Conquer] promotion",
       "All newly-trained [Military] units [in this city] receive the [Search and Find] promotion",
+      "All newly-trained [Military] units [in this city] receive the [Speed Loaders] promotion",
+      "All newly-trained [Military] units [in this city] receive the [Belajar Cepat] promotion",
       "Destroyed when the city is captured"
     ],
     "requiredTech": "Bronze Working",
