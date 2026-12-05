@@ -64,7 +64,7 @@
     "uniques": [
       "Free [Great Prophet] appears",
       "All newly-trained [Great Prophet] units [in this city] receive the [Orang Suci] promotion",
-      "[+200]% Natural religion spread [in all cities]"
+      "[+250]% Natural religion spread [in all cities]"
     ],
     "civilopediaText": [
       {
@@ -139,14 +139,14 @@
     "name": "Money Laundry",
     "cost": 500,
     "happiness": 10,
-    "maintenance": 500,
+    "maintenance": 1000,
     "requiredTech": "Akulturasi Masyarakat"
   },
   {
     "name": "Library",
     "cost": 75,
     "science": 2,
-    "maintenance": 1,
+    "maintenance": 2,
     "requiredTech": "Writing",
     "uniques": [
       "[+1 Science] per [2] population [in this city]"
