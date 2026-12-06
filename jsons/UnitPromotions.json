@@ -80,11 +80,11 @@
   {
     "name": "Military Prestige",
     "uniques": [
-      "[+100]% Strength <vs [Barbarian] units>"
+      "[+1000]% Strength <vs [Barbarian] units>"
     ],
     "civilopediaText": [
       {
-        "text": "Increases combat strength by 100% when fighting Barbarian units."
+        "text": "Increases combat strength by 1000% when fighting Barbarian units."
       }
     ]
   },
@@ -102,7 +102,7 @@
   {
     "name": "Pengawas",
     "uniques": [
-      "[1] Sight"
+      "[2] Sight"
     ],
     "civilopediaText": [
       {
