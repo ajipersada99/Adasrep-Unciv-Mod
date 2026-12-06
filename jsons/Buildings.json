@@ -38,7 +38,7 @@
     "replaces": "Barracks",
     "uniqueTo": "Adasrep Federation",
     "hurryCostModifier": 25,
-    "maintenance": 1000,
+    "maintenance": 100,
     "uniques": [
       "New [Military] units start with [7500] XP [in this city]",
       "All newly-trained [Military] units [in this city] receive the [Rejuvenation] promotion",
