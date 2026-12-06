@@ -1,4 +1,3 @@
-
 [
 {
 "name": "Adasrep Federation",
@@ -693,7 +692,7 @@
 },
 {
 "name": "Almaty",
-"cityStateType": "Almaty",
+"cityStateType": "Militaristic",
 "personality": "Friendly",
 "uniques": [
 "Cannot build [Military] units"
