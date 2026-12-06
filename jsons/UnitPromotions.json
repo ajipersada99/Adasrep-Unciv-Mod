@@ -76,5 +76,16 @@
     "uniques": [
       "[+50]% Strength <when fighting in [Enemy Land] tiles>"
     ]
+  },
+  {
+    "name": "Military Prestige",
+    "uniques": [
+      "[+1000]% Strength <vs [Barbarian] units>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Increases combat strength by 1000% when fighting Barbarian units."
+      }
+    ]
   }
 ]
