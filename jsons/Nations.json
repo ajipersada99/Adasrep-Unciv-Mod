@@ -695,7 +695,8 @@
     "cityStateType": "Militaristic",
     "personality": "Friendly",
     "uniques": [
-      "Cannot build [Military] units"
+      "Cannot build [Military] units",
+      "Provides [Kazaki] units every ≈[3] turns"
     ],
     "cities": [
       "Almaty"
