@@ -50,6 +50,7 @@
       "Enables [All] units to enter ocean tiles",
       "[-50]% Gold cost of acquiring tiles [in all cities]",
       "[+100]% Yield from every [Natural Wonder]",
+      "[Gold] cost of purchasing items in cities [-25]%",
       "[+4] Movement"
     ],
     "cities": [
