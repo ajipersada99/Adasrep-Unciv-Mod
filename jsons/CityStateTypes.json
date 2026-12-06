@@ -3,10 +3,12 @@
   {
     "name": "Almaty Militaristic",
     "friendBonusUniques": [
-      "Provides [Kazaki] units every ≈[8] turns"
+      "Provides [Kazaki] units every ≈[8] turns",
+      "Military Units gifted from City-States start with [2760] XP"
     ],
     "allyBonusUniques": [
-      "Provides [Kazaki] units every ≈[5] turns"
+      "Provides [Kazaki] units every ≈[5] turns",
+      "Military Units gifted from City-States start with [2760] XP"
     ],
     "color": [
       115,
