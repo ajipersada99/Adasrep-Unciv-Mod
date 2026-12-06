@@ -21,6 +21,17 @@
     ]
   },
   {
+    "name": "Barracks",
+    "hurryCostModifier": 25,
+    "maintenance": 1,
+    "uniques": [
+      "New [Military] units start with [15] XP [in this city]",
+      "All newly-trained [Military] units [in this city] receive the [Military Prestige] promotion",
+      "Destroyed when the city is captured"
+    ],
+    "requiredTech": "Bronze Working"
+  },
+  {
     "name": "Baricade",
     "replaces": "Barracks",
     "uniqueTo": "Adasrep Federation",
