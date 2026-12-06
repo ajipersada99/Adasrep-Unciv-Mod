@@ -1,0 +1,17 @@
+
+[
+  {
+    "name": "Almaty Militaristic",
+    "friendBonusUniques": [
+      "Provides [Kazaki] units every ≈[8] turns"
+    ],
+    "allyBonusUniques": [
+      "Provides [Kazaki] units every ≈[5] turns"
+    ],
+    "color": [
+      115,
+      99,
+      235
+    ]
+  }
+]
