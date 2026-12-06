@@ -1,967 +1,968 @@
+
 [
-  {
-    "name": "Adasrep Federation",
-    "leaderName": "Adzi",
-    "preferredVictoryType": "Domination",
-    "startIntroPart1": "Sok Sing Berjaya Abadi Salamina",
-    "startIntroPart2": "Lancar Jaya Aman Sentosa Salawasna",
-    "uniqueName": "Omnipotent Policy",
-    "uniques": [
-      "[+200]% [Production] [in all cities]",
-      "[+200]% [Culture] [in all cities]",
-      "[+150]% [Food] [in all cities]",
-      "[+150]% [Happiness] [in all cities]",
-      "[+100]% [Science] [in all cities]",
-      "[+100]% [Faith] [in all cities]",
-      "[+50]% [Gold] [in all cities]",
-      "[+25] Unit Supply per city",
-      "[-75]% enemy spy effectiveness <in cities with a [Constabulary]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "Gain an extra spy <upon entering the [Renaissance era]>",
-      "[+100]% spy effectiveness [in all cities]",
-      "[+100]% counterintelligence effectiveness [in all cities]",
-      "New spies start with [2] level(s)",
-      "Free [Great General] appears",
-      "Free [Great General] appears",
-      "Free [Great General] appears",
-      "Free [Great General] appears",
-      "[+100]% Strength <for [Embarked] units> <when defending>",
-      "[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>",
-      "[+35]% Strength <for [Ranged] units> <when adjacent to a [Melee] unit>",
-      "[-15]% Culture cost of adopting new Policies",
-      "[-15]% Culture cost of natural border growth [in all cities]",
-      "No damage penalty for wounded units <for [non-[Air]] units>",
-      "[+2] Sight <for [{Military} {Land}] units>",
-      "[+3] Sight <for [{Military} {Water}] units>",
-      "New [Pengintai Elit] units start with [100] XP [in all cities]",
-      "Enables embarkation for land units",
-      "Enables [All] units to enter ocean tiles",
-      "[-50]% Gold cost of acquiring tiles [in all cities]",
-      "[+100]% Yield from every [Natural Wonder]",
-      "[Gold] cost of purchasing items in cities [-25]%",
-      "[+4] Movement"
-    ],
-    "cities": [
-      "Centralia",
-      "Bhineka",
-      "Astana",
-      "Dharma",
-      "Sasana",
-      "Arcanagara",
-      "Karsa",
-      "Kencana",
-      "Mahardika",
-      "Cakrawala",
-      "Nusadaya",
-      "Arunika",
-      "Jayakarta",
-      "Wiranata",
-      "Samudera",
-      "Ratnadipa",
-      "Suryanegara",
-      "Adinata",
-      "Pradipta",
-      "Raya",
-      "Dirgantara",
-      "Widyapura",
-      "Nagaraksa",
-      "Tarumanegara",
-      "Wijayakusuma"
-    ],
-    "spyNames": [
-      "Telik Sandi",
-      "Sandi Yudha",
-      "Niskala",
-      "Gayatri",
-      "Mahesa",
-      "Malahayati",
-      "Bayuaji",
-      "Srikandi",
-      "Jayanti",
-      "Maesaroh",
-      "Majalaya",
-      "Bayuwangi",
-      "Kanda",
-      "Malamuning",
-      "Wirasena",
-      "Larasati",
-      "Cakrawira",
-      "Garuda Hitam",
-      "Dyah Pitaloka",
-      "Taji Halimun",
-      "Rangga Wisesa",
-      "Arya Wiratama",
-      "Dewi Andini",
-      "Jaya Kusuma",
-      "Raden Mahendra"
-    ],
-    "innerColor": [
-      226,
-      183,
-      12
-    ],
-    "outerColor": [
-      10,
-      97,
-      194
-    ],
-    "civilopediaText": [
-      {
-        "text": "Adasrep Federation is defined by the Omnipotent Policy: wise policy brings glory."
-      }
-    ]
-  },
-  {
-    "name": "Brussels",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Brussels"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      99,
-      99
-    ]
-  },
-  {
-    "name": "Bucharest",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Bucharest"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      138,
-      235
-    ]
-  },
-  {
-    "name": "Florence",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Florence"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      178,
-      235,
-      99
-    ]
-  },
-  {
-    "name": "Kabul",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Kabul"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      99,
-      218
-    ]
-  },
-  {
-    "name": "Kuala Lumpur",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Kuala Lumpur"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      235,
-      212
-    ]
-  },
-  {
-    "name": "Milan",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Milan"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      172,
-      99
-    ]
-  },
-  {
-    "name": "Monaco",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Monaco"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      132,
-      99,
-      235
-    ]
-  },
-  {
-    "name": "Prague",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Prague"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      104,
-      235,
-      99
-    ]
-  },
-  {
-    "name": "Yerevan",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Yerevan"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      99,
-      144
-    ]
-  },
-  {
-    "name": "Bratislava",
-    "cityStateType": "Cultured",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Bratislava"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      184,
-      235
-    ]
-  },
-  {
-    "name": "Cape Town",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Cape Town"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      223,
-      235,
-      99
-    ]
-  },
-  {
-    "name": "Manila",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Manila"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      206,
-      99,
-      235
-    ]
-  },
-  {
-    "name": "Mombasa",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Mombasa"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      235,
-      166
-    ]
-  },
-  {
-    "name": "Quebec City",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Quebec City"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      127,
-      99
-    ]
-  },
-  {
-    "name": "Ragusa",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Ragusa"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      110,
-      235
-    ]
-  },
-  {
-    "name": "Rio de Janeiro",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Rio de Janeiro"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      150,
-      235,
-      99
-    ]
-  },
-  {
-    "name": "Sydney",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Sydney"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      99,
-      190
-    ]
-  },
-  {
-    "name": "Venice",
-    "cityStateType": "Maritime",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Venice"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      229,
-      235
-    ]
-  },
-  {
-    "name": "Antwerp",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Antwerp"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      200,
-      99
-    ]
-  },
-  {
-    "name": "Cahokia",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Cahokia"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      161,
-      99,
-      235
-    ]
-  },
-  {
-    "name": "Colombo",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Colombo"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      235,
-      121
-    ]
-  },
-  {
-    "name": "Genoa",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Genoa"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      99,
-      116
-    ]
-  },
-  {
-    "name": "Hong Kong",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Hong Kong"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      156,
-      235
-    ]
-  },
-  {
-    "name": "Singapore",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Singapore"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      195,
-      235,
-      99
-    ]
-  },
-  {
-    "name": "Tyre",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Tyre"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      234,
-      99,
-      235
-    ]
-  },
-  {
-    "name": "Zanzibar",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Zanzibar"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      235,
-      194
-    ]
-  },
-  {
-    "name": "Zurich",
-    "cityStateType": "Mercantile",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Zurich"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      155,
-      99
-    ]
-  },
-  {
-    "name": "Almaty",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units",
-      "Provides [Kazaki] units every ≈[3] turns"
-    ],
-    "cities": [
-      "Almaty"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      115,
-      99,
-      235
-    ]
-  },
-  {
-    "name": "Belgrade",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Belgrade"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      122,
-      235,
-      99
-    ]
-  },
-  {
-    "name": "Budapest",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Budapest"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      99,
-      161
-    ]
-  },
-  {
-    "name": "Hanoi",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Hanoi"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      201,
-      235
-    ]
-  },
-  {
-    "name": "Sidon",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Sidon"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      228,
-      99
-    ]
-  },
-  {
-    "name": "Valletta",
-    "cityStateType": "Militaristic",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Valletta"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      189,
-      99,
-      235
-    ]
-  },
-  {
-    "name": "Kathmandu",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Kathmandu"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      235,
-      149
-    ]
-  },
-  {
-    "name": "Geneva",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Geneva"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      109,
-      99
-    ]
-  },
-  {
-    "name": "Jerusalem",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Jerusalem"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      127,
-      235
-    ]
-  },
-  {
-    "name": "La Venta",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "La Venta"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      167,
-      235,
-      99
-    ]
-  },
-  {
-    "name": "Lhasa",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Lhasa"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      99,
-      207
-    ]
-  },
-  {
-    "name": "Vatican City",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Vatican City"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      99,
-      235,
-      223
-    ]
-  },
-  {
-    "name": "Wittenberg",
-    "cityStateType": "Religious",
-    "personality": "Friendly",
-    "uniques": [
-      "Cannot build [Military] units"
-    ],
-    "cities": [
-      "Wittenberg"
-    ],
-    "outerColor": [
-      0,
-      0,
-      0
-    ],
-    "innerColor": [
-      235,
-      183,
-      99
-    ]
-  }
+{
+"name": "Adasrep Federation",
+"leaderName": "Adzi",
+"preferredVictoryType": "Domination",
+"startIntroPart1": "Sok Sing Berjaya Abadi Salamina",
+"startIntroPart2": "Lancar Jaya Aman Sentosa Salawasna",
+"uniqueName": "Omnipotent Policy",
+"uniques": [
+"[+200]% [Production] [in all cities]",
+"[+200]% [Culture] [in all cities]",
+"[+150]% [Food] [in all cities]",
+"[+150]% [Happiness] [in all cities]",
+"[+100]% [Science] [in all cities]",
+"[+100]% [Faith] [in all cities]",
+"[+50]% [Gold] [in all cities]",
+"[+25] Unit Supply per city",
+"[-75]% enemy spy effectiveness <in cities with a [Constabulary]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"Gain an extra spy <upon entering the [Renaissance era]>",
+"[+100]% spy effectiveness [in all cities]",
+"[+100]% counterintelligence effectiveness [in all cities]",
+"New spies start with [2] level(s)",
+"Free [Great General] appears",
+"Free [Great General] appears",
+"Free [Great General] appears",
+"Free [Great General] appears",
+"[+100]% Strength <for [Embarked] units> <when defending>",
+"[+35]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>",
+"[+35]% Strength <for [Ranged] units> <when adjacent to a [Melee] unit>",
+"[-15]% Culture cost of adopting new Policies",
+"[-15]% Culture cost of natural border growth [in all cities]",
+"No damage penalty for wounded units <for [non-[Air]] units>",
+"[+2] Sight <for [{Military} {Land}] units>",
+"[+3] Sight <for [{Military} {Water}] units>",
+"New [Pengintai Elit] units start with [100] XP [in all cities]",
+"Enables embarkation for land units",
+"Enables [All] units to enter ocean tiles",
+"[-50]% Gold cost of acquiring tiles [in all cities]",
+"[+100]% Yield from every [Natural Wonder]",
+"[Gold] cost of purchasing items in cities [-25]%",
+"[+4] Movement"
+],
+"cities": [
+"Centralia",
+"Bhineka",
+"Astana",
+"Dharma",
+"Sasana",
+"Arcanagara",
+"Karsa",
+"Kencana",
+"Mahardika",
+"Cakrawala",
+"Nusadaya",
+"Arunika",
+"Jayakarta",
+"Wiranata",
+"Samudera",
+"Ratnadipa",
+"Suryanegara",
+"Adinata",
+"Pradipta",
+"Raya",
+"Dirgantara",
+"Widyapura",
+"Nagaraksa",
+"Tarumanegara",
+"Wijayakusuma"
+],
+"spyNames": [
+"Telik Sandi",
+"Sandi Yudha",
+"Niskala",
+"Gayatri",
+"Mahesa",
+"Malahayati",
+"Bayuaji",
+"Srikandi",
+"Jayanti",
+"Maesaroh",
+"Majalaya",
+"Bayuwangi",
+"Kanda",
+"Malamuning",
+"Wirasena",
+"Larasati",
+"Cakrawira",
+"Garuda Hitam",
+"Dyah Pitaloka",
+"Taji Halimun",
+"Rangga Wisesa",
+"Arya Wiratama",
+"Dewi Andini",
+"Jaya Kusuma",
+"Raden Mahendra"
+],
+"innerColor": [
+226,
+183,
+12
+],
+"outerColor": [
+10,
+97,
+194
+],
+"civilopediaText": [
+{
+"text": "Adasrep Federation is defined by the Omnipotent Policy: wise policy brings glory."
+}
+]
+},
+{
+"name": "Brussels",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Brussels"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+99,
+99
+]
+},
+{
+"name": "Bucharest",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Bucharest"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+138,
+235
+]
+},
+{
+"name": "Florence",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Florence"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+178,
+235,
+99
+]
+},
+{
+"name": "Kabul",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Kabul"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+99,
+218
+]
+},
+{
+"name": "Kuala Lumpur",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Kuala Lumpur"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+235,
+212
+]
+},
+{
+"name": "Milan",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Milan"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+172,
+99
+]
+},
+{
+"name": "Monaco",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Monaco"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+132,
+99,
+235
+]
+},
+{
+"name": "Prague",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Prague"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+104,
+235,
+99
+]
+},
+{
+"name": "Yerevan",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Yerevan"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+99,
+144
+]
+},
+{
+"name": "Bratislava",
+"cityStateType": "Cultured",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Bratislava"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+184,
+235
+]
+},
+{
+"name": "Cape Town",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Cape Town"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+223,
+235,
+99
+]
+},
+{
+"name": "Manila",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Manila"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+206,
+99,
+235
+]
+},
+{
+"name": "Mombasa",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Mombasa"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+235,
+166
+]
+},
+{
+"name": "Quebec City",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Quebec City"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+127,
+99
+]
+},
+{
+"name": "Ragusa",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Ragusa"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+110,
+235
+]
+},
+{
+"name": "Rio de Janeiro",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Rio de Janeiro"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+150,
+235,
+99
+]
+},
+{
+"name": "Sydney",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Sydney"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+99,
+190
+]
+},
+{
+"name": "Venice",
+"cityStateType": "Maritime",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Venice"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+229,
+235
+]
+},
+{
+"name": "Antwerp",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Antwerp"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+200,
+99
+]
+},
+{
+"name": "Cahokia",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Cahokia"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+161,
+99,
+235
+]
+},
+{
+"name": "Colombo",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Colombo"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+235,
+121
+]
+},
+{
+"name": "Genoa",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Genoa"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+99,
+116
+]
+},
+{
+"name": "Hong Kong",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Hong Kong"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+156,
+235
+]
+},
+{
+"name": "Singapore",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Singapore"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+195,
+235,
+99
+]
+},
+{
+"name": "Tyre",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Tyre"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+234,
+99,
+235
+]
+},
+{
+"name": "Zanzibar",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Zanzibar"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+235,
+194
+]
+},
+{
+"name": "Zurich",
+"cityStateType": "Mercantile",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Zurich"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+155,
+99
+]
+},
+{
+"name": "Almaty",
+"cityStateType": "Militaristic",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units",
+"Provides [Kazaki] units every ≈[8] turns"
+],
+"cities": [
+"Almaty"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+115,
+99,
+235
+]
+},
+{
+"name": "Belgrade",
+"cityStateType": "Militaristic",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Belgrade"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+122,
+235,
+99
+]
+},
+{
+"name": "Budapest",
+"cityStateType": "Militaristic",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Budapest"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+99,
+161
+]
+},
+{
+"name": "Hanoi",
+"cityStateType": "Militaristic",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Hanoi"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+201,
+235
+]
+},
+{
+"name": "Sidon",
+"cityStateType": "Militaristic",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Sidon"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+228,
+99
+]
+},
+{
+"name": "Valletta",
+"cityStateType": "Militaristic",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Valletta"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+189,
+99,
+235
+]
+},
+{
+"name": "Kathmandu",
+"cityStateType": "Religious",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Kathmandu"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+235,
+149
+]
+},
+{
+"name": "Geneva",
+"cityStateType": "Religious",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Geneva"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+109,
+99
+]
+},
+{
+"name": "Jerusalem",
+"cityStateType": "Religious",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Jerusalem"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+127,
+235
+]
+},
+{
+"name": "La Venta",
+"cityStateType": "Religious",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"La Venta"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+167,
+235,
+99
+]
+},
+{
+"name": "Lhasa",
+"cityStateType": "Religious",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Lhasa"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+99,
+207
+]
+},
+{
+"name": "Vatican City",
+"cityStateType": "Religious",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Vatican City"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+99,
+235,
+223
+]
+},
+{
+"name": "Wittenberg",
+"cityStateType": "Religious",
+"personality": "Friendly",
+"uniques": [
+"Cannot build [Military] units"
+],
+"cities": [
+"Wittenberg"
+],
+"outerColor": [
+0,
+0,
+0
+],
+"innerColor": [
+235,
+183,
+99
+]
+}
 ]
