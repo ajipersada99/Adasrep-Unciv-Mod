@@ -2,10 +2,10 @@
   {
     "name": "Almaty",
     "friendBonusUniques": [
-      "Provides military units every ≈[8] turns"
+      "Provides [Cossack] units every ≈[10] turns"
     ],
     "allyBonusUniques": [
-      "Provides military units every ≈[5] turns"
+      "Provides [Cossack] units every ≈[7] turns"
     ],
     "color": [115, 99, 235]
   }
