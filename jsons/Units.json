@@ -1,4 +1,3 @@
-
 [
     {
         "name": "Pengintai Elit",
@@ -14,7 +13,8 @@
             "Ignore terrain cost",
             "Medic",
             "Medic II",
-            "March"
+            "March",
+            "Community Defender"
         ],
         "uniques": [
             "Can move immediately once bought",
