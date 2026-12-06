@@ -23,10 +23,12 @@
   {
     "name": "Barracks",
     "hurryCostModifier": 25,
-    "maintenance": 1,
+    "maintenance": 2,
     "uniques": [
       "New [Military] units start with [15] XP [in this city]",
       "All newly-trained [Military] units [in this city] receive the [Military Prestige] promotion",
+      "All newly-trained [Military] units [in this city] receive the [Barracks Discipline] promotion",
+      "All newly-trained [Military] units [in this city] receive the [Pengawas] promotion",
       "Destroyed when the city is captured"
     ],
     "requiredTech": "Bronze Working"
@@ -157,7 +159,7 @@
     "name": "Library",
     "cost": 75,
     "science": 2,
-    "maintenance": 1,
+    "maintenance": 2,
     "requiredTech": "Writing",
     "uniques": [
       "[+1 Science] per [2] population [in this city]"
