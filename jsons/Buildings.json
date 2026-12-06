@@ -23,7 +23,7 @@
   {
     "name": "Barracks",
     "hurryCostModifier": 25,
-    "maintenance": 2,
+    "maintenance": 3,
     "uniques": [
       "New [Military] units start with [15] XP [in this city]",
       "All newly-trained [Military] units [in this city] receive the [Military Prestige] promotion",
