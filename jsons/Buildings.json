@@ -89,7 +89,7 @@
     "name": "Energy Blaster",
     "cost": 2500,
     "cityStrength": 50,
-    "maintenance": 1250,
+    "maintenance": 1000,
     "requiredTech": "Particle Physics",
     "civilopediaText": [
       {
@@ -101,7 +101,7 @@
     "name": "Nano Shield",
     "cost": 2500,
     "cityHealth": 500,
-    "maintenance": 1250,
+    "maintenance": 1000,
     "requiredTech": "Nanotechnology",
     "civilopediaText": [
       {
@@ -151,8 +151,8 @@
   {
     "name": "Money Laundry",
     "cost": 500,
-    "happiness": 20,
-    "maintenance": 200,
+    "happiness": 25,
+    "maintenance": 250,
     "requiredTech": "Akulturasi Masyarakat"
   },
   {
