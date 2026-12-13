@@ -89,7 +89,7 @@
     "name": "Energy Blaster",
     "cost": 2500,
     "cityStrength": 50,
-    "maintenance": 1000,
+    "maintenance": 750,
     "requiredTech": "Particle Physics",
     "civilopediaText": [
       {
@@ -101,7 +101,7 @@
     "name": "Nano Shield",
     "cost": 2500,
     "cityHealth": 500,
-    "maintenance": 1000,
+    "maintenance": 750,
     "requiredTech": "Nanotechnology",
     "civilopediaText": [
       {
