@@ -151,8 +151,8 @@
   {
     "name": "Money Laundry",
     "cost": 500,
-    "happiness": 10,
-    "maintenance": 1000,
+    "happiness": 20,
+    "maintenance": 200,
     "requiredTech": "Akulturasi Masyarakat"
   },
   {
